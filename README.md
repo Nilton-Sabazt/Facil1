@@ -1,3 +1,7 @@
-Intrucciones
+###nEjercicio Taller de GIT
 
-Esta es otra modificación
+-Aprenderas muchas cosas 🐣🐣🐣
+-Aprenderas muchas cosas 🐣🐣🐣
+-Aprenderas muchas cosas 🐣🐣🐣
+-Aprenderas muchas cosas 🐣🐣🐣
+-Aprenderas muchas cosas 🐣🐣🐣
